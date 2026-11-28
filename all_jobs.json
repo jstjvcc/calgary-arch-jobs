@@ -11,17 +11,6 @@
     "scraped_at": "2026-03-15T20:26:25.265869"
   },
   {
-    "id": "jobspy_7ce98c64da3da0b4",
-    "title": "Intern, Design & Drafting Services",
-    "company": "TC Energy",
-    "location": "Calgary, Alberta, Canada",
-    "source": "Linkedin",
-    "url": "https://www.linkedin.com/jobs/view/4482567611",
-    "date": "2026-10-28",
-    "description": "**At TC Energy, we are proud to connect the world to the energy it needs.**\nGuided by our values of\n*safety in every step, personal accountability, one team and active learning*\n, we deliver the critical energy that North America and the world rely on while balancing reliability, affordability and sustainability.\n  \n  \nJoin us. Connect to what matters.\n  \n  \n**Work Term: May 2027 - August 2028**\n**To be considered, applications must include a resume and unofficial academic transcript. Incomplete",
-    "scraped_at": "2026-10-29T15:44:01.305920"
-  },
-  {
     "id": "jobspy_43bce4257644dbf8",
     "title": "Architect, Professional Services (GCP)",
     "company": "Softchoice",
@@ -570,5 +559,16 @@
     "date": "2026-11-25",
     "description": "",
     "scraped_at": "2026-11-25T18:58:12.689508"
+  },
+  {
+    "id": "linkedin_556b99d337e037b8",
+    "title": "Architectural Contract Administration Assistant",
+    "company": "TalentSphere Staffing Solutions",
+    "location": "Calgary, Alberta, Canada",
+    "source": "LinkedIn",
+    "url": "https://ca.linkedin.com/jobs/view/architectural-contract-administration-assistant-at-talentsphere-staffing-solutions-4480157412",
+    "date": "2026-11-27",
+    "description": "",
+    "scraped_at": "2026-11-28T17:15:41.873737"
   }
 ]
