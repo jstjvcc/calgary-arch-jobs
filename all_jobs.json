@@ -11,17 +11,6 @@
     "scraped_at": "2026-03-15T20:26:25.265869"
   },
   {
-    "id": "jobspy_43bce4257644dbf8",
-    "title": "Architect, Professional Services (GCP)",
-    "company": "Softchoice",
-    "location": "Calgary, Alberta, Canada",
-    "source": "Linkedin",
-    "url": "https://www.linkedin.com/jobs/view/4484156329",
-    "date": "2026-10-29",
-    "description": "**Why You\u2019ll Love Softchoice**\nAt Softchoice, a World Wide Technology (WWT) company, we work together to make a new world happen. As an IT solutions provider serving U.S. commercial and SMB organizations, as well as the entire Canadian market, we help organizations turn ambition into real\u2011world outcomes. We do this through the delivery of secure cloud, AI, software and digital workplace solutions that enable agility, innovation and growth.\n  \n  \nWith a highly engaged, high-performing team, we ar",
-    "scraped_at": "2026-10-30T15:25:14.653523"
-  },
-  {
     "id": "jobspy_af86f079d1135885",
     "title": "Architect, Professional Services",
     "company": "Softchoice",
@@ -570,5 +559,16 @@
     "date": "2026-11-27",
     "description": "",
     "scraped_at": "2026-11-28T17:15:41.873737"
+  },
+  {
+    "id": "linkedin_9d850ea905af1ba3",
+    "title": "Architect, Workplace and Power Platform",
+    "company": "Softchoice",
+    "location": "Calgary, Alberta, Canada",
+    "source": "LinkedIn",
+    "url": "https://ca.linkedin.com/jobs/view/architect-workplace-and-power-platform-at-softchoice-4453055381",
+    "date": "2026-11-28",
+    "description": "",
+    "scraped_at": "2026-11-29T17:18:43.031683"
   }
 ]
