@@ -570,5 +570,16 @@
     "date": "2026-11-28",
     "description": "",
     "scraped_at": "2026-11-29T17:18:43.031683"
+  },
+  {
+    "id": "jobspy_15c08a2ffe4b12c7",
+    "title": "Security Delinea Engineer",
+    "company": "Apptoza Inc.",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4494561947",
+    "date": "2026-11-30",
+    "description": "**Role Descriptions:**\n\n- Security Delinea Engineer (Delinea to SAML Integration)| We are seeking an experienced Security Delinea Engineer to support the integration of Delinea (formerly Thycotic/Centrify) with SAML-based authentication solutions.\n\n- The candidate will be responsible for configuring Delinea platforms| integrating Identity Providers (IdPs)| implementing Single Sign-On (SSO)| enhancing Privileged Access Management (PAM) capabilities| and ensuring secure authentication and authoriz",
+    "scraped_at": "2026-11-30T21:48:26.988865"
   }
 ]
