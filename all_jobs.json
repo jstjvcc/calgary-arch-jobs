@@ -11,17 +11,6 @@
     "scraped_at": "2026-03-15T20:26:25.265869"
   },
   {
-    "id": "jobspy_af86f079d1135885",
-    "title": "Architect, Professional Services",
-    "company": "Softchoice",
-    "location": "Calgary, Alberta, Canada",
-    "source": "Linkedin",
-    "url": "https://www.linkedin.com/jobs/view/4433256676",
-    "date": "2026-10-23",
-    "description": "nan",
-    "scraped_at": "2026-11-01T15:37:02.952974"
-  },
-  {
     "id": "jobspy_42e91c49bcf1d7fe",
     "title": "Co-Op, IT, Digital Delivery",
     "company": "Nutrien",
@@ -581,5 +570,49 @@
     "date": "2026-11-30",
     "description": "**Role Descriptions:**\n\n- Security Delinea Engineer (Delinea to SAML Integration)| We are seeking an experienced Security Delinea Engineer to support the integration of Delinea (formerly Thycotic/Centrify) with SAML-based authentication solutions.\n\n- The candidate will be responsible for configuring Delinea platforms| integrating Identity Providers (IdPs)| implementing Single Sign-On (SSO)| enhancing Privileged Access Management (PAM) capabilities| and ensuring secure authentication and authoriz",
     "scraped_at": "2026-11-30T21:48:26.988865"
+  },
+  {
+    "id": "jobspy_aec6ad73b8aa6787",
+    "title": "Assistant Professor of Architecture (2 FT positions)",
+    "company": "University of Calgary",
+    "location": "Calgary, AB, Canada",
+    "source": "Indeed",
+    "url": "https://ca.indeed.com/viewjob?jk=9c0ddcd11f7983bb",
+    "date": "2026-12-02",
+    "description": "**Description**\n\n  \n\n**Assistant Professor, Architecture (2 FT POSITIONS)**\n\nThe **School of Architecture, Planning and Landscape (SAPL)** at the University of Calgary invites applications for **two tenure-track positions** in Architecture at the rank of **Assistant Professor** with a primary focus in Design Studio and a secondary focus in at least one of the following areas:\n\n* **Indigenous Design, Knowledge Systems, and Material Practices**\n* **Computational and Generative Design, Digital Tech",
+    "scraped_at": "2026-12-02T06:16:01.959703"
+  },
+  {
+    "id": "jobspy_c456c8acf707fa8e",
+    "title": "Land Development Engineering Student (Co-op) \u2013 16 Months",
+    "company": "EXP",
+    "location": "Calgary, AB, Canada",
+    "source": "Indeed",
+    "url": "https://ca.indeed.com/viewjob?jk=ed643b0d1eed7105",
+    "date": "2026-12-01",
+    "description": "**Land Development Engineering Student (Co-op) \u2013 16 Months**  \n**Calgary, AB**\n\nAt EXP, we\u2019re driven to provide innovative solutions for the world\u2019s built and natural environments. As a team of engineers, architects, designers, scientists, creators and a community of professionals, we bring diverse and talented people together to solve the world\u2019s most complex challenges. Here, you join a team that leverages differences, harnesses their entrepreneurial spirit in an employee-owned company, that b",
+    "scraped_at": "2026-12-02T06:16:01.959992"
+  },
+  {
+    "id": "jobspy_a79a029dd9cccb78",
+    "title": "Architecte/leader technique AWS",
+    "company": "Deloitte",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4496637286",
+    "date": "2026-12-01",
+    "description": "nan",
+    "scraped_at": "2026-12-02T06:16:01.961824"
+  },
+  {
+    "id": "jobspy_1f60835b47dc88dc",
+    "title": "Assistant Professor of Architecture (History and Theory)",
+    "company": "University of Calgary",
+    "location": "Calgary, AB, Canada",
+    "source": "Indeed",
+    "url": "https://ca.indeed.com/viewjob?jk=5de54e8b51740906",
+    "date": "2026-12-02",
+    "description": "**Description**\n\n  \n\n**Assistant Professor, Architecture in History/Theory**\n\nThe **School of Architecture, Planning and Landscape (SAPL)** at the University of Calgary invites applications for a full-time **tenure-track position in Architecture** at the rank of **Assistant Professor**, with a primary focus in **Architectural History and Theory** and the ability to teach at both the undergraduate and graduate levels. The successful candidate will contribute to shaping and evolving the history an",
+    "scraped_at": "2026-12-02T06:17:59.847142"
   }
 ]
