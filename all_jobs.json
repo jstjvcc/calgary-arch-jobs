@@ -11,17 +11,6 @@
     "scraped_at": "2026-03-15T20:26:25.265869"
   },
   {
-    "id": "jobspy_2b7745baf73fb3bf",
-    "title": "Junior Highway Designer",
-    "company": "Egis Group",
-    "location": "Calgary, AB, Canada",
-    "source": "Indeed",
-    "url": "https://ca.indeed.com/viewjob?jk=ec718e4a699b2b27",
-    "date": "2026-11-05",
-    "description": "* Permanent Contract\n\n* Entry-Level\n\n* Calgary\n\n* Design and Engineering\n\n  \n\nAbout Us\n\n  \n  \n\n**Ready to take the next step in your career?** Join Egis and be part of our exciting growth across Canada. As a member of our global team of 23,500+ engineers, architects, scientists and consultants, you'll help deliver some of the country's most impactful infrastructure, transportation, buildings and energy projects while building a career with global opportunities and local impact.\n\n  \n  \n\nAbout the",
-    "scraped_at": "2026-11-05T16:55:58.823836"
-  },
-  {
     "id": "jobspy_dc61264064296a4b",
     "title": "Assistant Professor, Schulich School of Engineering, Department of Geomatics Engineering",
     "company": "University of Calgary",
@@ -669,5 +658,93 @@
     "date": "2026-12-03",
     "description": "nan",
     "scraped_at": "2026-12-04T17:33:41.752892"
+  },
+  {
+    "id": "jobspy_3adde83a95317df8",
+    "title": "Intern, Integrations Engineer",
+    "company": "LodgeLink",
+    "location": "Calgary, AB, Canada",
+    "source": "Indeed",
+    "url": "https://ca.indeed.com/viewjob?jk=c218d678c9f77922",
+    "date": "2026-12-04",
+    "description": "**Intern, Integration Engineer**  \n**Calgary, AB**\n\n**About the Role**  \n  \nWe're hiring an Intern, Integration Engineer to join our Calgary team from **May 2027 through August 2028**. This opportunity is ideal for a student pursuing a degree in Software Engineering, Computer Science, Computer Engineering, or a related field who is seeking an extended internship as part of their academic program.\n\nAs a member of our Integrated Technology Solutions team, you'll work alongside experienced integrat",
+    "scraped_at": "2026-12-05T17:36:34.854122"
+  },
+  {
+    "id": "jobspy_37a6b9e710b28d0f",
+    "title": "Intern, Integrations Engineer",
+    "company": "LodgeLink",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4496118739",
+    "date": "2026-12-04",
+    "description": "**Intern, Integration Engineer**\n**Calgary, AB**\n**About The Role**\nWe're hiring an Intern, Integration Engineer to join our Calgary team from\n**May 2027 through August 2028**\n. This opportunity is ideal for a student pursuing a degree in Software Engineering, Computer Science, Computer Engineering, or a related field who is seeking an extended internship as part of their academic program.\n  \n  \nAs a member of our Integrated Technology Solutions team, you'll work alongside experienced integratio",
+    "scraped_at": "2026-12-05T17:36:34.854279"
+  },
+  {
+    "id": "jobspy_4cf05b73f6074c53",
+    "title": "Project Controls Co-op Student",
+    "company": "Burns & McDonnell",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4497571841",
+    "date": "2026-12-04",
+    "description": "**Description**\nDepartment: Construction-Design-Build: Project Controls\n  \n  \nCompany: Burns & McDonnell Canada\n  \n  \nWork Term: 4\u201316 months, depending on student availability and project needs\n  \n  \nLocation: Calgary office, with travel to project sites as needed\n  \n  \n**Position Overview**\nBurns & McDonnell is seeking a motivated and analytical engineering student to join our Canadian Project Controls team. This internship provides an opportunity to gain practical experience in the planning, e",
+    "scraped_at": "2026-12-05T17:36:34.854361"
+  },
+  {
+    "id": "linkedin_090d1f1e2996e027",
+    "title": "SAP Cloud Platform & SaaS Architect",
+    "company": "BuzzClan",
+    "location": "Calgary, Alberta, Canada",
+    "source": "LinkedIn",
+    "url": "https://ca.linkedin.com/jobs/view/sap-cloud-platform-saas-architect-at-buzzclan-4495722911",
+    "date": "2026-12-03",
+    "description": "",
+    "scraped_at": "2026-12-05T17:37:58.785614"
+  },
+  {
+    "id": "linkedin_9777b1f775e4878e",
+    "title": "SAP Cloud Platform & SaaS Architect",
+    "company": "BuzzClan",
+    "location": "Calgary, Alberta, Canada",
+    "source": "LinkedIn",
+    "url": "https://ca.linkedin.com/jobs/view/sap-cloud-platform-saas-architect-at-buzzclan-4496113858",
+    "date": "2026-12-04",
+    "description": "",
+    "scraped_at": "2026-12-05T17:37:58.785713"
+  },
+  {
+    "id": "linkedin_117db66a4f444b09",
+    "title": "Architecte de solutions",
+    "company": "Bank of Canada",
+    "location": "Calgary, Alberta, Canada",
+    "source": "LinkedIn",
+    "url": "https://ca.linkedin.com/jobs/view/architecte-de-solutions-at-bank-of-canada-4497596069",
+    "date": "2026-12-04",
+    "description": "",
+    "scraped_at": "2026-12-05T17:37:58.785795"
+  },
+  {
+    "id": "linkedin_16c479b8d26aa140",
+    "title": "SAP Cloud Platform & SaaS Architect",
+    "company": "Dasro Consulting Inc.",
+    "location": "Calgary, Alberta, Canada",
+    "source": "LinkedIn",
+    "url": "https://ca.linkedin.com/jobs/view/sap-cloud-platform-saas-architect-at-dasro-consulting-inc-4498234296",
+    "date": "2026-12-03",
+    "description": "",
+    "scraped_at": "2026-12-05T17:37:58.786036"
+  },
+  {
+    "id": "jobspy_ee1a8c314ab83f75",
+    "title": "Architecte de solutions",
+    "company": "Bank of Canada",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4497596069",
+    "date": "2026-12-04",
+    "description": "nan",
+    "scraped_at": "2026-12-05T17:38:27.031121"
   }
 ]
