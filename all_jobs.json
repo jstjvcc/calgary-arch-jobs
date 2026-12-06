@@ -11,17 +11,6 @@
     "scraped_at": "2026-03-15T20:26:25.265869"
   },
   {
-    "id": "jobspy_dc61264064296a4b",
-    "title": "Assistant Professor, Schulich School of Engineering, Department of Geomatics Engineering",
-    "company": "University of Calgary",
-    "location": "Calgary, AB, Canada",
-    "source": "Indeed",
-    "url": "https://ca.indeed.com/viewjob?jk=50837088e72f8bce",
-    "date": "2026-11-06",
-    "description": "**Description**\n\nThe **Schulich School of Engineering** at the University of Calgary invites applications for a tenure-track faculty position at the rank of **Assistant Professor in Geomatics Engineering.** The anticipated start date is July 1, 2027 or a mutually agreed date.\n\nThe successful candidate will demonstrate a strong record of high-quality research and publications; the potential to establish a successful externally funded research program and achieve international recognition within a",
-    "scraped_at": "2026-11-06T16:32:56.508184"
-  },
-  {
     "id": "jobspy_443e088ccfd6dcee",
     "title": "Snowflake Architect",
     "company": "Celebal Technologies",
@@ -746,5 +735,16 @@
     "date": "2026-12-04",
     "description": "nan",
     "scraped_at": "2026-12-05T17:38:27.031121"
+  },
+  {
+    "id": "linkedin_0e2e0af048d06b88",
+    "title": "ServiceNow Architecture Consultant",
+    "company": "CGI",
+    "location": "Calgary, Alberta, Canada",
+    "source": "LinkedIn",
+    "url": "https://ca.linkedin.com/jobs/view/servicenow-architecture-consultant-at-cgi-4491050108",
+    "date": "2026-12-05",
+    "description": "",
+    "scraped_at": "2026-12-06T17:33:31.715708"
   }
 ]
