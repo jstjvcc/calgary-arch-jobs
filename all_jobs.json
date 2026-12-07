@@ -746,5 +746,27 @@
     "date": "2026-12-05",
     "description": "",
     "scraped_at": "2026-12-06T17:33:31.715708"
+  },
+  {
+    "id": "linkedin_836fedbaf589afe0",
+    "title": "Clean Energy Rotation Program (Entry-Level)",
+    "company": "Renewable Careers",
+    "location": "Calgary, Alberta, Canada",
+    "source": "LinkedIn",
+    "url": "https://ca.linkedin.com/jobs/view/clean-energy-rotation-program-entry-level-at-renewable-careers-4499274956",
+    "date": "2026-12-07",
+    "description": "",
+    "scraped_at": "2026-12-07T22:15:23.588578"
+  },
+  {
+    "id": "jobspy_ecc5be6a388da764",
+    "title": "SAP Cloud Platform & SaaS Architect",
+    "company": "BuzzClan",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4496113858",
+    "date": "2026-12-04",
+    "description": "SAP Cloud Platform & SaaS Architect\n\n**Location:**\nCalgary, AB, Canada (Hybrid \u2013 3 days onsite, 2 days remote)\n\n**Duration:**\n12 Months (January 2027 \u2013 December 2027)\n\n**Schedule:**\n40 hours per week\n\n**Job Summary**\n\nWe are seeking an experienced SAP Cloud Platform & SaaS Architect to lead the architecture and enablement of SAP Business Technology Platform (BTP) and SAP cloud solutions within a large-scale SAP S/4HANA transformation program.\n\nThe ideal candidate will have strong expertise in SA",
+    "scraped_at": "2026-12-07T22:16:37.944997"
   }
 ]
