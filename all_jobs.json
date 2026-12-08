@@ -11,17 +11,6 @@
     "scraped_at": "2026-03-15T20:26:25.265869"
   },
   {
-    "id": "jobspy_443e088ccfd6dcee",
-    "title": "Snowflake Architect",
-    "company": "Celebal Technologies",
-    "location": "Calgary, Alberta, Canada",
-    "source": "Linkedin",
-    "url": "https://www.linkedin.com/jobs/view/4484634665",
-    "date": "2026-11-03",
-    "description": "nan",
-    "scraped_at": "2026-11-08T15:43:19.905248"
-  },
-  {
     "id": "jobspy_a899e42f8a87e7b1",
     "title": "Co-op/Intern Computer Science or Engineering Student - Data & Software Specialist (May 2027)",
     "company": "Spartan Controls",
@@ -768,5 +757,16 @@
     "date": "2026-12-04",
     "description": "SAP Cloud Platform & SaaS Architect\n\n**Location:**\nCalgary, AB, Canada (Hybrid \u2013 3 days onsite, 2 days remote)\n\n**Duration:**\n12 Months (January 2027 \u2013 December 2027)\n\n**Schedule:**\n40 hours per week\n\n**Job Summary**\n\nWe are seeking an experienced SAP Cloud Platform & SaaS Architect to lead the architecture and enablement of SAP Business Technology Platform (BTP) and SAP cloud solutions within a large-scale SAP S/4HANA transformation program.\n\nThe ideal candidate will have strong expertise in SA",
     "scraped_at": "2026-12-07T22:16:37.944997"
+  },
+  {
+    "id": "jobspy_7fb4cde25bfe0c40",
+    "title": "Summer Internship Program - Canadian Brokerage",
+    "company": "CBRE",
+    "location": "Calgary, AB, Canada",
+    "source": "Indeed",
+    "url": "https://ca.indeed.com/viewjob?jk=26acccc55ed4852e",
+    "date": "2026-12-08",
+    "description": "**About The Role:**\n\nThis internship is designed for current undergraduate or graduate students enrolled in a Canadian university or college who are interested in pursuing a career in commercial real estate. Participation in the program is intended to provide exposure to CBRE\u2019s world class Advisory business while developing valuable skills, earned by working alongside dedicated professionals in the largest and most successful global commercial real estate services firm.\n\nThe internship accelerat",
+    "scraped_at": "2026-12-08T21:01:46.117767"
   }
 ]
