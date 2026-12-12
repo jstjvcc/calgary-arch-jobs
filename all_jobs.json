@@ -11,17 +11,6 @@
     "scraped_at": "2026-03-15T20:26:25.265869"
   },
   {
-    "id": "linkedin_b2ab161442d74848",
-    "title": "Architect, Professional Services",
-    "company": "Softchoice",
-    "location": "Calgary, Alberta, Canada",
-    "source": "LinkedIn",
-    "url": "https://ca.linkedin.com/jobs/view/architect-professional-services-at-softchoice-4435481755",
-    "date": "2026-11-11",
-    "description": "",
-    "scraped_at": "2026-11-11T16:50:13.000984"
-  },
-  {
     "id": "jobspy_9c2523fe49726f28",
     "title": "System Engineering Intern",
     "company": "Lockheed Martin",
@@ -878,5 +867,82 @@
     "date": "2026-12-10",
     "description": "nan",
     "scraped_at": "2026-12-11T02:10:56.810201"
+  },
+  {
+    "id": "jobspy_ad51475acdf8734b",
+    "title": "SAP Functional Architect, Record to Report",
+    "company": "Nutrien",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4498791200",
+    "date": "2026-12-10",
+    "description": "nan",
+    "scraped_at": "2026-12-12T01:59:07.986207"
+  },
+  {
+    "id": "linkedin_8eb3e47093ce76a1",
+    "title": "Architecte de solutions de s\u00e9curit\u00e9 et de mise en \u0153uvre",
+    "company": "Bank of Canada",
+    "location": "Calgary, Alberta, Canada",
+    "source": "LinkedIn",
+    "url": "https://ca.linkedin.com/jobs/view/architecte-de-solutions-de-s%C3%A9curit%C3%A9-et-de-mise-en-%C5%93uvre-at-bank-of-canada-4499766625",
+    "date": "2026-12-10",
+    "description": "",
+    "scraped_at": "2026-12-12T01:59:53.792004"
+  },
+  {
+    "id": "jobspy_982b9cf7bd48e8a3",
+    "title": "Intern, Canada Projects Mainline East",
+    "company": "TC Energy",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4499509698",
+    "date": "2026-12-11",
+    "description": "**At TC Energy, we are proud to connect the world to the energy it needs.**\nGuided by our values of\n*safety in every step, personal accountability, one team and active learning*\n, we deliver the critical energy that North America and the world rely on while balancing reliability, affordability and sustainability.\n  \n  \nJoin us. Connect to what matters.\n  \n  \n**Work Term: May 3, 2027 - August 24, 2028**\n**To be considered, applications must include a resume and unofficial academic transcript. Inc",
+    "scraped_at": "2026-12-12T02:00:41.591196"
+  },
+  {
+    "id": "jobspy_3998ebdebd9a8f53",
+    "title": "Tech & Transformation - Human Capital - New Grad 2027 - Multiple Locations",
+    "company": "Deloitte",
+    "location": "Calgary, AB, Canada",
+    "source": "Indeed",
+    "url": "https://ca.indeed.com/viewjob?jk=722a0a0976823d03",
+    "date": "2026-12-12",
+    "description": "**Job Type:** New Graduate  \n**Work Model:** Hybrid\n  \n**Reference code:** 136106  \n**Primary Location:** Toronto, ON  \n**All Available Locations:** Calgary, AB; Halifax, NS; Montreal, QC; Toronto, ON; Vancouver, BC; Winnipeg, MB\n\n  \n\n**HR Strategy & Technology Available Locations:** Calgary, AB; Halifax, NS; Montreal, QC; Vancouver, BC; Winnipeg, MB\n\n**Organization & Work Transformation Available Locations:** Toronto, ON; Winnipeg, MB\n\n  \n\n**Our Purpose**\n\n  \n\nAt Deloitte, our Purpose is to mak",
+    "scraped_at": "2026-12-12T02:01:01.829092"
+  },
+  {
+    "id": "linkedin_97a2d281d33fb576",
+    "title": "SAP Cloud Platform & SaaS Architect",
+    "company": "Hays",
+    "location": "Calgary, Alberta, Canada",
+    "source": "LinkedIn",
+    "url": "https://ca.linkedin.com/jobs/view/sap-cloud-platform-saas-architect-at-hays-4500853988",
+    "date": "2026-12-10",
+    "description": "",
+    "scraped_at": "2026-12-12T02:01:07.684095"
+  },
+  {
+    "id": "jobspy_d0075fda93fe73a9",
+    "title": "Tech & Transformation - Human Capital - Summer Co-op/Intern 2027 - Multiple Locations",
+    "company": "Deloitte",
+    "location": "Calgary, AB, Canada",
+    "source": "Indeed",
+    "url": "https://ca.indeed.com/viewjob?jk=38f660e603a1321f",
+    "date": "2026-12-12",
+    "description": "**Job Type:** Co-op/Intern  \n**Work Model:** Hybrid\n  \n**Reference code:** 136108  \n**Primary Location:** Toronto, ON  \n**All Available Locations:** Calgary, AB; Halifax, NS; Montreal, QC; Toronto, ON; Vancouver, BC; Winnipeg, MB\n\n  \n\n**HR Strategy & Technology Available Locations:** Calgary, AB; Halifax, NS; Montreal, QC; Toronto, ON; Vancouver, BC; Winnipeg, MB\n\n**Organization & Work Transformation Available Locations:** Calgary, AB; Halifax, NS; Montreal, QC; Toronto, ON; Vancouver, BC; Winni",
+    "scraped_at": "2026-12-12T02:01:31.750798"
+  },
+  {
+    "id": "jobspy_8a84b420bc4555e0",
+    "title": "Architecte de solutions de s\u00e9curit\u00e9 et de mise en \u0153uvre",
+    "company": "Bank of Canada",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4499766625",
+    "date": "2026-12-10",
+    "description": "nan",
+    "scraped_at": "2026-12-12T02:01:31.751100"
   }
 ]
