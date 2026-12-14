@@ -11,39 +11,6 @@
     "scraped_at": "2026-03-15T20:26:25.265869"
   },
   {
-    "id": "jobspy_9c2523fe49726f28",
-    "title": "System Engineering Intern",
-    "company": "Lockheed Martin",
-    "location": "Calgary, Alberta, Canada",
-    "source": "Linkedin",
-    "url": "https://www.linkedin.com/jobs/view/4488549868",
-    "date": "2026-11-12",
-    "description": "**Standard Job Description**\nAs a Systems Engineer you will be working on mission critical software for the control and analytics of uncrewed vehicles and systems.\n  \n  \nLockheed Martin Skunk Works Canada software is deployed globally in Small (SUAS), Medium (Shadow RQ-7), Large (Grey Eagle MQ-1C), and high altitude pseudo satellite (HAPS) systems as well as surface vehicles and target systems.\n  \n  \nAs part of the Skunk Works team, you'll have the opportunity to work on cutting edge next genera",
-    "scraped_at": "2026-11-13T16:51:59.083506"
-  },
-  {
-    "id": "linkedin_dbc08605a445e1d3",
-    "title": "Technical Co-op I: Software Development Intern",
-    "company": "Lockheed Martin",
-    "location": "Calgary, Alberta, Canada",
-    "source": "LinkedIn",
-    "url": "https://ca.linkedin.com/jobs/view/technical-co-op-i-software-development-intern-at-lockheed-martin-4488571158",
-    "date": "2026-11-12",
-    "description": "",
-    "scraped_at": "2026-11-13T16:57:33.713420"
-  },
-  {
-    "id": "linkedin_39f5b39d91a9d25b",
-    "title": "System Engineering Intern",
-    "company": "Lockheed Martin",
-    "location": "Calgary, Alberta, Canada",
-    "source": "LinkedIn",
-    "url": "https://ca.linkedin.com/jobs/view/system-engineering-intern-at-lockheed-martin-4488549868",
-    "date": "2026-11-12",
-    "description": "",
-    "scraped_at": "2026-11-13T16:57:33.713671"
-  },
-  {
     "id": "jobspy_b8d9bc25ba75509c",
     "title": "ServiceNow Architecture Consultant",
     "company": "CGI",
@@ -944,5 +911,16 @@
     "date": "2026-12-10",
     "description": "nan",
     "scraped_at": "2026-12-12T02:01:31.751100"
+  },
+  {
+    "id": "jobspy_b669ba457ddf4e92",
+    "title": "Applied Managed Services & Cloud Managed Services - New Grad 2027 - Multiple Locations",
+    "company": "Deloitte",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4501766619",
+    "date": "2026-12-13",
+    "description": "nan",
+    "scraped_at": "2026-12-14T00:18:56.028405"
   }
 ]
