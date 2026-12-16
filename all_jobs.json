@@ -867,5 +867,71 @@
     "date": "2026-12-10",
     "description": "nan",
     "scraped_at": "2026-12-15T05:52:26.668531"
+  },
+  {
+    "id": "jobspy_b1fa4454b4698adf",
+    "title": "Civil/Structural Co-op Student - Transportation (Winter 2027 - 8 months)",
+    "company": "Stantec",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4502785036",
+    "date": "2026-12-15",
+    "description": "nan",
+    "scraped_at": "2026-12-16T04:00:43.821342"
+  },
+  {
+    "id": "jobspy_cd970258d618748e",
+    "title": "May 2027 Geographic Information Systems (GIS) Co-op",
+    "company": "Glencore",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4501848027",
+    "date": "2026-12-15",
+    "description": "nan",
+    "scraped_at": "2026-12-16T04:00:43.821390"
+  },
+  {
+    "id": "jobspy_abc2d2c2f100d1d8",
+    "title": "May 2027 Geographic Information Systems (GIS) Co-op",
+    "company": "Elk Valley Resources",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4500783343",
+    "date": "2026-12-15",
+    "description": "nan",
+    "scraped_at": "2026-12-16T04:00:43.821421"
+  },
+  {
+    "id": "jobspy_6eeb34503aaa31fc",
+    "title": "National Operations Services Student",
+    "company": "Bird Construction",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4501363979",
+    "date": "2026-12-11",
+    "description": "Our internships and co-ops are designed to provide you with a business relevant project that will allow you to independently manage your own area of responsibility, while receiving support from an assigned Supervisor and Technical Mentor. We\u2019ll help you discover your strengths and development areas in a challenging, fun, and supportive work environment.\n  \n  \nWe are seeking a student to join us for a 4 or 8-month co-op position starting in May 2027. This position will be based out of Calgary, AB",
+    "scraped_at": "2026-12-16T04:00:43.821478"
+  },
+  {
+    "id": "jobspy_bd0639f52a1eab75",
+    "title": "Transmission & Distribution Intern (Calgary)",
+    "company": "Burns & McDonnell",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4499612869",
+    "date": "2026-12-09",
+    "description": "nan",
+    "scraped_at": "2026-12-16T04:00:43.821560"
+  },
+  {
+    "id": "jobspy_29c02b802f7daa06",
+    "title": "Civil/Structural Co-op Student - Transportation (Winter 2027 - 8 months)",
+    "company": "Stantec",
+    "location": "Calgary, AB, Canada",
+    "source": "Indeed",
+    "url": "https://ca.indeed.com/viewjob?jk=262b5af721d658a2",
+    "date": "2026-12-16",
+    "description": "Learning begins in the classroom but there\u2019s no better place to gain real-world experience than with Stantec. Interns are an integral part of our teams, working to solve some of the world's most complex challenges.\n\nAs an intern, you\u2019ll work alongside our experienced practitioners and with our clients and communities. This hands-on experience will equip you with practical skills, build your network, and provide opportunities that set you up for success.\n\nYour Opportunity\n\nOur Transportation grou",
+    "scraped_at": "2026-12-16T04:01:11.948858"
   }
 ]
