@@ -183,8 +183,8 @@ body{
       <div class="masthead__city">📍 Calgary, Alberta</div>
     </div>
     <div style="text-align:right">
-      <div class="masthead__date">Updated December 16, 2026</div>
-      <div class="counter">1</div>
+      <div class="masthead__date">Updated December 17, 2026</div>
+      <div class="counter">4</div>
       <span class="counter__label">New today</span>
     </div>
   </div>
@@ -202,23 +202,18 @@ body{
   <!-- Tab nav -->
   <div class="tab-nav">
     <button class="tab-btn active" onclick="switchTab('listings',this)">All Listings</button>
-    <button class="tab-btn" onclick="switchTab('new',this)">New Today <span class="tab-count" id="new-count-badge">1</span></button>
+    <button class="tab-btn" onclick="switchTab('new',this)">New Today <span class="tab-count" id="new-count-badge">4</span></button>
     <button class="tab-btn" onclick="switchTab('hidden',this)">Hidden <span class="tab-count" id="hidden-count-badge">0</span></button>
   </div>
 
   <!-- New today tab -->
   <section id="tab-new" class="tab-panel" style="display:none">
-    <div class="jobs-grid" id="new-grid"><div class="job-card-wrap" data-job-id="jobspy_b7efa68c47b3334a"><button class="dismiss-btn" onclick="dismissJob('jobspy_b7efa68c47b3334a',event)" title="Hide this listing">✕</button><a href="https://www.linkedin.com/jobs/view/4503019768" target="_blank" rel="noopener" class="job-card  job-card--new" data-source="Linkedin" data-scraped="1797448435"><div class="job-card__header"><span class="job-source" style="background:#555">Linkedin</span><span class="badge-new">NEW</span></div><h3 class="job-title">Indigenous (First Nations, Metis & Inuit) talent community: future opportunities</h3><p class="job-company">Deloitte</p><p class="job-location">📍 Calgary, Alberta, Canada</p><p class="job-date">🕐 2026-12-16</p><p class="job-desc">**Job Type:**
-Co-op/Intern
-**Work Model:**
-Hybrid
-  
-  
-**Reference code:**
-136317
-**Primary Location:**
-Vancouver, BC
-**All Avail…</p></a></div></div>
+    <div class="jobs-grid" id="new-grid"><div class="job-card-wrap" data-job-id="jobspy_8cee4ffa615579b5"><button class="dismiss-btn" onclick="dismissJob('jobspy_8cee4ffa615579b5',event)" title="Hide this listing">✕</button><a href="https://ca.indeed.com/viewjob?jk=ba5e42f447197032" target="_blank" rel="noopener" class="job-card  job-card--new" data-source="Indeed" data-scraped="1797521323"><div class="job-card__header"><span class="job-source" style="background:#7A9DB0">Indeed</span><span class="badge-new">NEW</span></div><h3 class="job-title">IT/OT Systems Specialist</h3><p class="job-company">Streamline Control Solutions</p><p class="job-location">📍 Calgary, AB, Canada</p><p class="job-date">🕐 2026-12-16</p><p class="job-desc">**ROLE OVERVIEW**
+
+Streamline Control is hiring an IT/OT Systems Specialist to run our internal IT operations and support OT proje…</p></a></div>
+<div class="job-card-wrap" data-job-id="linkedin_3674c7c7a2a14ecc"><button class="dismiss-btn" onclick="dismissJob('linkedin_3674c7c7a2a14ecc',event)" title="Hide this listing">✕</button><a href="https://ca.linkedin.com/jobs/view/may-2027-geographic-information-systems-gis-co-op-at-glencore-4501848027" target="_blank" rel="noopener" class="job-card  job-card--new" data-source="LinkedIn" data-scraped="1797521439"><div class="job-card__header"><span class="job-source" style="background:#7A9DB0">LinkedIn</span><span class="badge-new">NEW</span></div><h3 class="job-title">May 2027 Geographic Information Systems (GIS) Co-op</h3><p class="job-company">Glencore</p><p class="job-location">📍 Calgary, Alberta, Canada</p><p class="job-date">🕐 2026-12-15</p></a></div>
+<div class="job-card-wrap" data-job-id="linkedin_a92cc8794c03758c"><button class="dismiss-btn" onclick="dismissJob('linkedin_a92cc8794c03758c',event)" title="Hide this listing">✕</button><a href="https://ca.linkedin.com/jobs/view/engineering-co-op-student-earthworks-and-roadways-at-aecon-group-inc-4469051945" target="_blank" rel="noopener" class="job-card  job-card--new" data-source="LinkedIn" data-scraped="1797521439"><div class="job-card__header"><span class="job-source" style="background:#7A9DB0">LinkedIn</span><span class="badge-new">NEW</span></div><h3 class="job-title">Engineering Co-op Student (Earthworks and Roadways)</h3><p class="job-company">Aecon Group Inc.</p><p class="job-location">📍 Calgary, Alberta, Canada</p><p class="job-date">🕐 2026-12-17</p></a></div>
+<div class="job-card-wrap" data-job-id="linkedin_25e6067f6d74fcf3"><button class="dismiss-btn" onclick="dismissJob('linkedin_25e6067f6d74fcf3',event)" title="Hide this listing">✕</button><a href="https://ca.linkedin.com/jobs/view/may-2027-geographic-information-systems-gis-co-op-at-elk-valley-resources-4500783343" target="_blank" rel="noopener" class="job-card  job-card--new" data-source="LinkedIn" data-scraped="1797521439"><div class="job-card__header"><span class="job-source" style="background:#7A9DB0">LinkedIn</span><span class="badge-new">NEW</span></div><h3 class="job-title">May 2027 Geographic Information Systems (GIS) Co-op</h3><p class="job-company">Elk Valley Resources</p><p class="job-location">📍 Calgary, Alberta, Canada</p><p class="job-date">🕐 2026-12-15</p></a></div></div>
   </section>
 
   <!-- All listings tab -->
@@ -239,7 +234,13 @@ Vancouver, BC
       <button class="filter-btn date-btn" onclick="filterDate(7,this)">Last Week</button>
       <button class="filter-btn date-btn" onclick="filterDate(14,this)">Last 2 Weeks</button>
     </div>
-    <div class="jobs-grid" id="all-grid"><div class="job-card-wrap" data-job-id="jobspy_b7efa68c47b3334a"><button class="dismiss-btn" onclick="dismissJob('jobspy_b7efa68c47b3334a',event)" title="Hide this listing">✕</button><a href="https://www.linkedin.com/jobs/view/4503019768" target="_blank" rel="noopener" class="job-card  job-card--new" data-source="Linkedin" data-scraped="1797448435"><div class="job-card__header"><span class="job-source" style="background:#555">Linkedin</span><span class="badge-new">NEW</span></div><h3 class="job-title">Indigenous (First Nations, Metis & Inuit) talent community: future opportunities</h3><p class="job-company">Deloitte</p><p class="job-location">📍 Calgary, Alberta, Canada</p><p class="job-date">🕐 2026-12-16</p><p class="job-desc">**Job Type:**
+    <div class="jobs-grid" id="all-grid"><div class="job-card-wrap" data-job-id="linkedin_25e6067f6d74fcf3"><button class="dismiss-btn" onclick="dismissJob('linkedin_25e6067f6d74fcf3',event)" title="Hide this listing">✕</button><a href="https://ca.linkedin.com/jobs/view/may-2027-geographic-information-systems-gis-co-op-at-elk-valley-resources-4500783343" target="_blank" rel="noopener" class="job-card  job-card--new" data-source="LinkedIn" data-scraped="1797521439"><div class="job-card__header"><span class="job-source" style="background:#7A9DB0">LinkedIn</span><span class="badge-new">NEW</span></div><h3 class="job-title">May 2027 Geographic Information Systems (GIS) Co-op</h3><p class="job-company">Elk Valley Resources</p><p class="job-location">📍 Calgary, Alberta, Canada</p><p class="job-date">🕐 2026-12-15</p></a></div>
+<div class="job-card-wrap" data-job-id="linkedin_a92cc8794c03758c"><button class="dismiss-btn" onclick="dismissJob('linkedin_a92cc8794c03758c',event)" title="Hide this listing">✕</button><a href="https://ca.linkedin.com/jobs/view/engineering-co-op-student-earthworks-and-roadways-at-aecon-group-inc-4469051945" target="_blank" rel="noopener" class="job-card  job-card--new" data-source="LinkedIn" data-scraped="1797521439"><div class="job-card__header"><span class="job-source" style="background:#7A9DB0">LinkedIn</span><span class="badge-new">NEW</span></div><h3 class="job-title">Engineering Co-op Student (Earthworks and Roadways)</h3><p class="job-company">Aecon Group Inc.</p><p class="job-location">📍 Calgary, Alberta, Canada</p><p class="job-date">🕐 2026-12-17</p></a></div>
+<div class="job-card-wrap" data-job-id="linkedin_3674c7c7a2a14ecc"><button class="dismiss-btn" onclick="dismissJob('linkedin_3674c7c7a2a14ecc',event)" title="Hide this listing">✕</button><a href="https://ca.linkedin.com/jobs/view/may-2027-geographic-information-systems-gis-co-op-at-glencore-4501848027" target="_blank" rel="noopener" class="job-card  job-card--new" data-source="LinkedIn" data-scraped="1797521439"><div class="job-card__header"><span class="job-source" style="background:#7A9DB0">LinkedIn</span><span class="badge-new">NEW</span></div><h3 class="job-title">May 2027 Geographic Information Systems (GIS) Co-op</h3><p class="job-company">Glencore</p><p class="job-location">📍 Calgary, Alberta, Canada</p><p class="job-date">🕐 2026-12-15</p></a></div>
+<div class="job-card-wrap" data-job-id="jobspy_8cee4ffa615579b5"><button class="dismiss-btn" onclick="dismissJob('jobspy_8cee4ffa615579b5',event)" title="Hide this listing">✕</button><a href="https://ca.indeed.com/viewjob?jk=ba5e42f447197032" target="_blank" rel="noopener" class="job-card  job-card--new" data-source="Indeed" data-scraped="1797521323"><div class="job-card__header"><span class="job-source" style="background:#7A9DB0">Indeed</span><span class="badge-new">NEW</span></div><h3 class="job-title">IT/OT Systems Specialist</h3><p class="job-company">Streamline Control Solutions</p><p class="job-location">📍 Calgary, AB, Canada</p><p class="job-date">🕐 2026-12-16</p><p class="job-desc">**ROLE OVERVIEW**
+
+Streamline Control is hiring an IT/OT Systems Specialist to run our internal IT operations and support OT proje…</p></a></div>
+<div class="job-card-wrap" data-job-id="jobspy_b7efa68c47b3334a"><button class="dismiss-btn" onclick="dismissJob('jobspy_b7efa68c47b3334a',event)" title="Hide this listing">✕</button><a href="https://www.linkedin.com/jobs/view/4503019768" target="_blank" rel="noopener" class="job-card" data-source="Linkedin" data-scraped="1797448435"><div class="job-card__header"><span class="job-source" style="background:#555">Linkedin</span></div><h3 class="job-title">Indigenous (First Nations, Metis & Inuit) talent community: future opportunities</h3><p class="job-company">Deloitte</p><p class="job-location">📍 Calgary, Alberta, Canada</p><p class="job-date">🕐 2026-12-16</p><p class="job-desc">**Job Type:**
 Co-op/Intern
 **Work Model:**
 Hybrid
