@@ -11,17 +11,6 @@
     "scraped_at": "2026-03-15T20:26:25.265869"
   },
   {
-    "id": "jobspy_0abed3b51f99ac56",
-    "title": "Architecte de solutions Microsoft Dynamics 365 F&O",
-    "company": "BDO Canada",
-    "location": "Calgary, Alberta, Canada",
-    "source": "Linkedin",
-    "url": "https://www.linkedin.com/jobs/view/4490367766",
-    "date": "2026-11-16",
-    "description": "nan",
-    "scraped_at": "2026-11-18T17:41:04.859856"
-  },
-  {
     "id": "jobspy_45f31f41ce911060",
     "title": "Engineering Intern, Buildings",
     "company": "TYLin",
@@ -933,5 +922,38 @@
     "date": "2026-12-17",
     "description": "",
     "scraped_at": "2026-12-18T15:29:22.098171"
+  },
+  {
+    "id": "jobspy_954b2eec7bef92be",
+    "title": "Architect",
+    "company": "AtkinsR\u00e9alis",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4504166467",
+    "date": "2026-12-18",
+    "description": "**Overview**\nThis role is part of AtkinsR\u00e9alis Architecture & Design Canada Inc., bringing together expertise in architectural design and project delivery across Canada.\n  \n  \nJoin our dynamic team as an Intermediate Architect in Calgary, where you will play a key role in the design, coordination, and delivery of complex institutional, healthcare, industrial, and public-sector facilities.\n  \n  \nThis opportunity will allow you to lead significant project components, strengthen relationships with ",
+    "scraped_at": "2026-12-19T14:47:59.930070"
+  },
+  {
+    "id": "jobspy_7c51019d7ffa6844",
+    "title": "AI & Automation Consultant Intern / Stagiaire conseiller en IA et automatisation",
+    "company": "IBM",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4502564119",
+    "date": "2026-12-18",
+    "description": "nan",
+    "scraped_at": "2026-12-19T14:48:30.766976"
+  },
+  {
+    "id": "linkedin_8d2f3d3881e708f7",
+    "title": "Architect",
+    "company": "AtkinsR\u00e9alis",
+    "location": "Calgary, Alberta, Canada",
+    "source": "LinkedIn",
+    "url": "https://ca.linkedin.com/jobs/view/architect-at-atkinsr%C3%A9alis-4504166467",
+    "date": "2026-12-18",
+    "description": "",
+    "scraped_at": "2026-12-19T14:48:46.978737"
   }
 ]
