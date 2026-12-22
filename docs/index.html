@@ -183,8 +183,8 @@ body{
       <div class="masthead__city">📍 Calgary, Alberta</div>
     </div>
     <div style="text-align:right">
-      <div class="masthead__date">Updated December 21, 2026</div>
-      <div class="counter">4</div>
+      <div class="masthead__date">Updated December 22, 2026</div>
+      <div class="counter">0</div>
       <span class="counter__label">New today</span>
     </div>
   </div>
@@ -202,24 +202,13 @@ body{
   <!-- Tab nav -->
   <div class="tab-nav">
     <button class="tab-btn active" onclick="switchTab('listings',this)">All Listings</button>
-    <button class="tab-btn" onclick="switchTab('new',this)">New Today <span class="tab-count" id="new-count-badge">4</span></button>
+    <button class="tab-btn" onclick="switchTab('new',this)">New Today <span class="tab-count" id="new-count-badge">0</span></button>
     <button class="tab-btn" onclick="switchTab('hidden',this)">Hidden <span class="tab-count" id="hidden-count-badge">0</span></button>
   </div>
 
   <!-- New today tab -->
   <section id="tab-new" class="tab-panel" style="display:none">
-    <div class="jobs-grid" id="new-grid"><div class="job-card-wrap" data-job-id="jobspy_16aa3adeaf14be2c"><button class="dismiss-btn" onclick="dismissJob('jobspy_16aa3adeaf14be2c',event)" title="Hide this listing">✕</button><a href="https://ca.indeed.com/viewjob?jk=12fffceee5b20e93" target="_blank" rel="noopener" class="job-card  job-card--new" data-source="Indeed" data-scraped="1797877290"><div class="job-card__header"><span class="job-source" style="background:#7A9DB0">Indeed</span><span class="badge-new">NEW</span></div><h3 class="job-title">Land Development Engineering Student (Co-op) – 16 Months</h3><p class="job-company">EXP</p><p class="job-location">📍 Calgary, AB, Canada</p><p class="job-date">🕐 2026-12-17</p><p class="job-desc">**Land Development Engineering Student (Co-op) – 16 Months**
-
-**Calgary, AB**
-
-At EXP, we’re driven to provide innovative solution…</p></a></div>
-<div class="job-card-wrap" data-job-id="jobspy_f07c104575b67afe"><button class="dismiss-btn" onclick="dismissJob('jobspy_f07c104575b67afe',event)" title="Hide this listing">✕</button><a href="https://www.linkedin.com/jobs/view/4502677625" target="_blank" rel="noopener" class="job-card  job-card--new" data-source="Linkedin" data-scraped="1797877317"><div class="job-card__header"><span class="job-source" style="background:#555">Linkedin</span><span class="badge-new">NEW</span></div><h3 class="job-title">ServiceNow Architect</h3><p class="job-company">Themesoft Inc.</p><p class="job-location">📍 Calgary, Alberta, Canada</p><p class="job-date">🕐 2026-12-15</p><p class="job-desc">nan…</p></a></div>
-<div class="job-card-wrap" data-job-id="jobspy_9e719d82626a55c8"><button class="dismiss-btn" onclick="dismissJob('jobspy_9e719d82626a55c8',event)" title="Hide this listing">✕</button><a href="https://www.glassdoor.ca/job-listing/j?jl=1010356298777" target="_blank" rel="noopener" class="job-card  job-card--new" data-source="Glassdoor" data-scraped="1797877467"><div class="job-card__header"><span class="job-source" style="background:#879979">Glassdoor</span><span class="badge-new">NEW</span></div><h3 class="job-title">Land Development Engineering Student (Co-op) – 16 Months</h3><p class="job-company">EXP</p><p class="job-location">📍 Calgary, Canada</p><p class="job-date">🕐 2026-12-17</p><p class="job-desc">**Land Development Engineering Student (Co-op) – 16 Months**
-
-**Calgary, AB**
-
-At EXP, we’re driven to provide innovative solution…</p></a></div>
-<div class="job-card-wrap" data-job-id="jobspy_cbf482029fb75389"><button class="dismiss-btn" onclick="dismissJob('jobspy_cbf482029fb75389',event)" title="Hide this listing">✕</button><a href="https://www.glassdoor.ca/job-listing/j?jl=1010355249290" target="_blank" rel="noopener" class="job-card  job-card--new" data-source="Glassdoor" data-scraped="1797877481"><div class="job-card__header"><span class="job-source" style="background:#879979">Glassdoor</span><span class="badge-new">NEW</span></div><h3 class="job-title">Civil/Structural Co-op Student - Transportation (Winter 2027 - 8 months)</h3><p class="job-company">Stantec</p><p class="job-location">📍 Calgary, Canada</p><p class="job-date">🕐 2026-12-16</p><p class="job-desc">Learning begins in the classroom but there’s no better place to gain real-world experience than with Stantec. Interns are an integ…</p></a></div></div>
+    <div class="jobs-grid" id="new-grid"><p class="no-jobs">No new jobs today — check back tomorrow! 🏛</p></div>
   </section>
 
   <!-- All listings tab -->
@@ -240,14 +229,14 @@ At EXP, we’re driven to provide innovative solution…</p></a></div>
       <button class="filter-btn date-btn" onclick="filterDate(7,this)">Last Week</button>
       <button class="filter-btn date-btn" onclick="filterDate(14,this)">Last 2 Weeks</button>
     </div>
-    <div class="jobs-grid" id="all-grid"><div class="job-card-wrap" data-job-id="jobspy_cbf482029fb75389"><button class="dismiss-btn" onclick="dismissJob('jobspy_cbf482029fb75389',event)" title="Hide this listing">✕</button><a href="https://www.glassdoor.ca/job-listing/j?jl=1010355249290" target="_blank" rel="noopener" class="job-card  job-card--new" data-source="Glassdoor" data-scraped="1797877481"><div class="job-card__header"><span class="job-source" style="background:#879979">Glassdoor</span><span class="badge-new">NEW</span></div><h3 class="job-title">Civil/Structural Co-op Student - Transportation (Winter 2027 - 8 months)</h3><p class="job-company">Stantec</p><p class="job-location">📍 Calgary, Canada</p><p class="job-date">🕐 2026-12-16</p><p class="job-desc">Learning begins in the classroom but there’s no better place to gain real-world experience than with Stantec. Interns are an integ…</p></a></div>
-<div class="job-card-wrap" data-job-id="jobspy_9e719d82626a55c8"><button class="dismiss-btn" onclick="dismissJob('jobspy_9e719d82626a55c8',event)" title="Hide this listing">✕</button><a href="https://www.glassdoor.ca/job-listing/j?jl=1010356298777" target="_blank" rel="noopener" class="job-card  job-card--new" data-source="Glassdoor" data-scraped="1797877467"><div class="job-card__header"><span class="job-source" style="background:#879979">Glassdoor</span><span class="badge-new">NEW</span></div><h3 class="job-title">Land Development Engineering Student (Co-op) – 16 Months</h3><p class="job-company">EXP</p><p class="job-location">📍 Calgary, Canada</p><p class="job-date">🕐 2026-12-17</p><p class="job-desc">**Land Development Engineering Student (Co-op) – 16 Months**
+    <div class="jobs-grid" id="all-grid"><div class="job-card-wrap" data-job-id="jobspy_cbf482029fb75389"><button class="dismiss-btn" onclick="dismissJob('jobspy_cbf482029fb75389',event)" title="Hide this listing">✕</button><a href="https://www.glassdoor.ca/job-listing/j?jl=1010355249290" target="_blank" rel="noopener" class="job-card" data-source="Glassdoor" data-scraped="1797877481"><div class="job-card__header"><span class="job-source" style="background:#879979">Glassdoor</span></div><h3 class="job-title">Civil/Structural Co-op Student - Transportation (Winter 2027 - 8 months)</h3><p class="job-company">Stantec</p><p class="job-location">📍 Calgary, Canada</p><p class="job-date">🕐 2026-12-16</p><p class="job-desc">Learning begins in the classroom but there’s no better place to gain real-world experience than with Stantec. Interns are an integ…</p></a></div>
+<div class="job-card-wrap" data-job-id="jobspy_9e719d82626a55c8"><button class="dismiss-btn" onclick="dismissJob('jobspy_9e719d82626a55c8',event)" title="Hide this listing">✕</button><a href="https://www.glassdoor.ca/job-listing/j?jl=1010356298777" target="_blank" rel="noopener" class="job-card" data-source="Glassdoor" data-scraped="1797877467"><div class="job-card__header"><span class="job-source" style="background:#879979">Glassdoor</span></div><h3 class="job-title">Land Development Engineering Student (Co-op) – 16 Months</h3><p class="job-company">EXP</p><p class="job-location">📍 Calgary, Canada</p><p class="job-date">🕐 2026-12-17</p><p class="job-desc">**Land Development Engineering Student (Co-op) – 16 Months**
 
 **Calgary, AB**
 
 At EXP, we’re driven to provide innovative solution…</p></a></div>
-<div class="job-card-wrap" data-job-id="jobspy_f07c104575b67afe"><button class="dismiss-btn" onclick="dismissJob('jobspy_f07c104575b67afe',event)" title="Hide this listing">✕</button><a href="https://www.linkedin.com/jobs/view/4502677625" target="_blank" rel="noopener" class="job-card  job-card--new" data-source="Linkedin" data-scraped="1797877317"><div class="job-card__header"><span class="job-source" style="background:#555">Linkedin</span><span class="badge-new">NEW</span></div><h3 class="job-title">ServiceNow Architect</h3><p class="job-company">Themesoft Inc.</p><p class="job-location">📍 Calgary, Alberta, Canada</p><p class="job-date">🕐 2026-12-15</p><p class="job-desc">nan…</p></a></div>
-<div class="job-card-wrap" data-job-id="jobspy_16aa3adeaf14be2c"><button class="dismiss-btn" onclick="dismissJob('jobspy_16aa3adeaf14be2c',event)" title="Hide this listing">✕</button><a href="https://ca.indeed.com/viewjob?jk=12fffceee5b20e93" target="_blank" rel="noopener" class="job-card  job-card--new" data-source="Indeed" data-scraped="1797877290"><div class="job-card__header"><span class="job-source" style="background:#7A9DB0">Indeed</span><span class="badge-new">NEW</span></div><h3 class="job-title">Land Development Engineering Student (Co-op) – 16 Months</h3><p class="job-company">EXP</p><p class="job-location">📍 Calgary, AB, Canada</p><p class="job-date">🕐 2026-12-17</p><p class="job-desc">**Land Development Engineering Student (Co-op) – 16 Months**
+<div class="job-card-wrap" data-job-id="jobspy_f07c104575b67afe"><button class="dismiss-btn" onclick="dismissJob('jobspy_f07c104575b67afe',event)" title="Hide this listing">✕</button><a href="https://www.linkedin.com/jobs/view/4502677625" target="_blank" rel="noopener" class="job-card" data-source="Linkedin" data-scraped="1797877317"><div class="job-card__header"><span class="job-source" style="background:#555">Linkedin</span></div><h3 class="job-title">ServiceNow Architect</h3><p class="job-company">Themesoft Inc.</p><p class="job-location">📍 Calgary, Alberta, Canada</p><p class="job-date">🕐 2026-12-15</p><p class="job-desc">nan…</p></a></div>
+<div class="job-card-wrap" data-job-id="jobspy_16aa3adeaf14be2c"><button class="dismiss-btn" onclick="dismissJob('jobspy_16aa3adeaf14be2c',event)" title="Hide this listing">✕</button><a href="https://ca.indeed.com/viewjob?jk=12fffceee5b20e93" target="_blank" rel="noopener" class="job-card" data-source="Indeed" data-scraped="1797877290"><div class="job-card__header"><span class="job-source" style="background:#7A9DB0">Indeed</span></div><h3 class="job-title">Land Development Engineering Student (Co-op) – 16 Months</h3><p class="job-company">EXP</p><p class="job-location">📍 Calgary, AB, Canada</p><p class="job-date">🕐 2026-12-17</p><p class="job-desc">**Land Development Engineering Student (Co-op) – 16 Months**
 
 **Calgary, AB**
 
