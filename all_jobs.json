@@ -11,17 +11,6 @@
     "scraped_at": "2026-03-15T20:26:25.265869"
   },
   {
-    "id": "jobspy_02e8579bcbb06f8c",
-    "title": "Engineering Intern",
-    "company": "De Havilland Aircraft of Canada Limited",
-    "location": "Calgary, Alberta, Canada",
-    "source": "Linkedin",
-    "url": "https://www.linkedin.com/jobs/view/4493676163",
-    "date": "2026-11-23",
-    "description": "De Havilland Aircraft of Canada Limited (DHC) is a storied name in the aerospace industry, recognized worldwide for its pioneering contributions to aviation and its unwavering commitment to quality, innovation, and reliability. Headquartered in Calgary, AB, DHC currently has approximately 2,400 employees across British Columbia, Alberta and Ontario, as well as in markets and distribution hubs world-wide.\n  \n  \nEstablished in 1928, De Havilland Canada has a rich history marked by the development ",
-    "scraped_at": "2026-11-23T20:42:33.812745"
-  },
-  {
     "id": "jobspy_b22bfe1b969f9e85",
     "title": "Engineering Co-op Student",
     "company": "UFA",
@@ -900,5 +889,60 @@
     "date": "2026-12-03",
     "description": "nan",
     "scraped_at": "2026-12-23T16:09:03.853915"
+  },
+  {
+    "id": "jobspy_13d29ae3942005d6",
+    "title": "Technical Engineering Seller Intern \u2013 Entry Level Sales Program 2027",
+    "company": "IBM",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4503846901",
+    "date": "2026-12-23",
+    "description": "**Introduction**\nAt IBM, technology creates value when it solves real business challenges. As an Entry-Level Technical Engineering Seller, you will work with clients and IBM technical experts to design, demonstrate, and deliver solutions across AI, hybrid cloud, automation, data, and security. This role combines technical problem-solving, customer engagement, and business consulting to help organizations achieve measurable outcomes while building the foundation for a career in technical sales an",
+    "scraped_at": "2026-12-24T16:00:37.972028"
+  },
+  {
+    "id": "jobspy_6ebae35d73657325",
+    "title": "Co-op or Intern, Functional Consulting (Business Applications & Application Engineering) - May 2027",
+    "company": "BDO Canada",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4505986049",
+    "date": "2026-12-23",
+    "description": "**Putting people first, every day**\nBDO is a firm built on a foundation of positive relationships with our people and our clients. Each day, our professionals provide exceptional service, helping clients with advice and insight they can trust. In turn, we offer an award-winning environment that fosters a people-first culture with a high priority on your personal and professional growth.\n  \n  \n**Your Opportunity**\nAt BDO, our Consulting teams bring together strong communicators, critical thinkers",
+    "scraped_at": "2026-12-24T16:00:37.972053"
+  },
+  {
+    "id": "linkedin_4798dda8737ea6fa",
+    "title": "Architecte de solutions, C\u00faram",
+    "company": "Deloitte",
+    "location": "Calgary, Alberta, Canada",
+    "source": "LinkedIn",
+    "url": "https://ca.linkedin.com/jobs/view/architecte-de-solutions-c%C3%BAram-at-deloitte-4496972803",
+    "date": "2026-12-24",
+    "description": "",
+    "scraped_at": "2026-12-24T16:03:54.834849"
+  },
+  {
+    "id": "linkedin_d9dd2de5300d209f",
+    "title": "API Platform Architect",
+    "company": "RBC",
+    "location": "Calgary, Alberta, Canada",
+    "source": "LinkedIn",
+    "url": "https://ca.linkedin.com/jobs/view/api-platform-architect-at-rbc-4506160324",
+    "date": "2026-12-24",
+    "description": "",
+    "scraped_at": "2026-12-24T16:03:54.834912"
+  },
+  {
+    "id": "linkedin_e5a097e9ef534203",
+    "title": "Architecte de solutions, SAP",
+    "company": "Deloitte",
+    "location": "Calgary, Alberta, Canada",
+    "source": "LinkedIn",
+    "url": "https://ca.linkedin.com/jobs/view/architecte-de-solutions-sap-at-deloitte-4496644121",
+    "date": "2026-12-23",
+    "description": "",
+    "scraped_at": "2026-12-24T16:03:54.835096"
   }
 ]
