@@ -944,5 +944,16 @@
     "date": "2026-12-23",
     "description": "",
     "scraped_at": "2026-12-24T16:03:54.835096"
+  },
+  {
+    "id": "jobspy_6d19bf0aa5396242",
+    "title": "Electrical Intern",
+    "company": "Vista Projects",
+    "location": "Calgary, AB, Canada",
+    "source": "Indeed",
+    "url": "https://ca.indeed.com/viewjob?jk=791c26d267f47055",
+    "date": "2026-12-24",
+    "description": "**What Vista Does**\n-------------------\n\nVista Projects is an integrated engineering firm who has been solving complex challenges in the energy industry since 1985. We are innovators at our core. We continually find better, smarter ways to design and deliver oil and gas projects, and we are proud to be contributing on some of the most exciting low-carbon and synthetic fuel developments in the North America. For our people, that means meaningful, varied work and a real chance to shape how modern ",
+    "scraped_at": "2026-12-25T16:06:11.161035"
   }
 ]
