@@ -183,8 +183,8 @@ body{
       <div class="masthead__city">📍 Calgary, Alberta</div>
     </div>
     <div style="text-align:right">
-      <div class="masthead__date">Updated December 25, 2026</div>
-      <div class="counter">1</div>
+      <div class="masthead__date">Updated December 26, 2026</div>
+      <div class="counter">0</div>
       <span class="counter__label">New today</span>
     </div>
   </div>
@@ -202,16 +202,13 @@ body{
   <!-- Tab nav -->
   <div class="tab-nav">
     <button class="tab-btn active" onclick="switchTab('listings',this)">All Listings</button>
-    <button class="tab-btn" onclick="switchTab('new',this)">New Today <span class="tab-count" id="new-count-badge">1</span></button>
+    <button class="tab-btn" onclick="switchTab('new',this)">New Today <span class="tab-count" id="new-count-badge">0</span></button>
     <button class="tab-btn" onclick="switchTab('hidden',this)">Hidden <span class="tab-count" id="hidden-count-badge">0</span></button>
   </div>
 
   <!-- New today tab -->
   <section id="tab-new" class="tab-panel" style="display:none">
-    <div class="jobs-grid" id="new-grid"><div class="job-card-wrap" data-job-id="jobspy_6d19bf0aa5396242"><button class="dismiss-btn" onclick="dismissJob('jobspy_6d19bf0aa5396242',event)" title="Hide this listing">✕</button><a href="https://ca.indeed.com/viewjob?jk=791c26d267f47055" target="_blank" rel="noopener" class="job-card  job-card--new" data-source="Indeed" data-scraped="1798214771"><div class="job-card__header"><span class="job-source" style="background:#7A9DB0">Indeed</span><span class="badge-new">NEW</span></div><h3 class="job-title">Electrical Intern</h3><p class="job-company">Vista Projects</p><p class="job-location">📍 Calgary, AB, Canada</p><p class="job-date">🕐 2026-12-24</p><p class="job-desc">**What Vista Does**
--------------------
-
-Vista Projects is an integrated engineering firm who has been solving complex challenges …</p></a></div></div>
+    <div class="jobs-grid" id="new-grid"><p class="no-jobs">No new jobs today — check back tomorrow! 🏛</p></div>
   </section>
 
   <!-- All listings tab -->
@@ -232,7 +229,7 @@ Vista Projects is an integrated engineering firm who has been solving complex ch
       <button class="filter-btn date-btn" onclick="filterDate(7,this)">Last Week</button>
       <button class="filter-btn date-btn" onclick="filterDate(14,this)">Last 2 Weeks</button>
     </div>
-    <div class="jobs-grid" id="all-grid"><div class="job-card-wrap" data-job-id="jobspy_6d19bf0aa5396242"><button class="dismiss-btn" onclick="dismissJob('jobspy_6d19bf0aa5396242',event)" title="Hide this listing">✕</button><a href="https://ca.indeed.com/viewjob?jk=791c26d267f47055" target="_blank" rel="noopener" class="job-card  job-card--new" data-source="Indeed" data-scraped="1798214771"><div class="job-card__header"><span class="job-source" style="background:#7A9DB0">Indeed</span><span class="badge-new">NEW</span></div><h3 class="job-title">Electrical Intern</h3><p class="job-company">Vista Projects</p><p class="job-location">📍 Calgary, AB, Canada</p><p class="job-date">🕐 2026-12-24</p><p class="job-desc">**What Vista Does**
+    <div class="jobs-grid" id="all-grid"><div class="job-card-wrap" data-job-id="jobspy_6d19bf0aa5396242"><button class="dismiss-btn" onclick="dismissJob('jobspy_6d19bf0aa5396242',event)" title="Hide this listing">✕</button><a href="https://ca.indeed.com/viewjob?jk=791c26d267f47055" target="_blank" rel="noopener" class="job-card" data-source="Indeed" data-scraped="1798214771"><div class="job-card__header"><span class="job-source" style="background:#7A9DB0">Indeed</span></div><h3 class="job-title">Electrical Intern</h3><p class="job-company">Vista Projects</p><p class="job-location">📍 Calgary, AB, Canada</p><p class="job-date">🕐 2026-12-24</p><p class="job-desc">**What Vista Does**
 -------------------
 
 Vista Projects is an integrated engineering firm who has been solving complex challenges …</p></a></div>
@@ -439,19 +436,6 @@ The **School of Architecture, Planning and Landscape …</p></a></div>
 - Security Delinea Engineer (Delinea to SAML Integration)| We are seeking an experienced Security Delinea …</p></a></div>
 <div class="job-card-wrap" data-job-id="linkedin_9d850ea905af1ba3"><button class="dismiss-btn" onclick="dismissJob('linkedin_9d850ea905af1ba3',event)" title="Hide this listing">✕</button><a href="https://ca.linkedin.com/jobs/view/architect-workplace-and-power-platform-at-softchoice-4453055381" target="_blank" rel="noopener" class="job-card" data-source="LinkedIn" data-scraped="1795972723"><div class="job-card__header"><span class="job-source" style="background:#7A9DB0">LinkedIn</span></div><h3 class="job-title">Architect, Workplace and Power Platform</h3><p class="job-company">Softchoice</p><p class="job-location">📍 Calgary, Alberta, Canada</p><p class="job-date">🕐 2026-11-28</p></a></div>
 <div class="job-card-wrap" data-job-id="linkedin_556b99d337e037b8"><button class="dismiss-btn" onclick="dismissJob('linkedin_556b99d337e037b8',event)" title="Hide this listing">✕</button><a href="https://ca.linkedin.com/jobs/view/architectural-contract-administration-assistant-at-talentsphere-staffing-solutions-4480157412" target="_blank" rel="noopener" class="job-card" data-source="LinkedIn" data-scraped="1795886141"><div class="job-card__header"><span class="job-source" style="background:#7A9DB0">LinkedIn</span></div><h3 class="job-title">Architectural Contract Administration Assistant</h3><p class="job-company">TalentSphere Staffing Solutions</p><p class="job-location">📍 Calgary, Alberta, Canada</p><p class="job-date">🕐 2026-11-27</p></a></div>
-<div class="job-card-wrap" data-job-id="linkedin_e9d7de6584c2ab77"><button class="dismiss-btn" onclick="dismissJob('linkedin_e9d7de6584c2ab77',event)" title="Hide this listing">✕</button><a href="https://ca.linkedin.com/jobs/view/engineering-co-op-student-at-aecon-group-inc-4469993431" target="_blank" rel="noopener" class="job-card" data-source="LinkedIn" data-scraped="1795633092"><div class="job-card__header"><span class="job-source" style="background:#7A9DB0">LinkedIn</span></div><h3 class="job-title">Engineering Co-op Student</h3><p class="job-company">Aecon Group Inc.</p><p class="job-location">📍 Calgary, Alberta, Canada</p><p class="job-date">🕐 2026-11-25</p></a></div>
-<div class="job-card-wrap" data-job-id="linkedin_5a81f180aae743ab"><button class="dismiss-btn" onclick="dismissJob('linkedin_5a81f180aae743ab',event)" title="Hide this listing">✕</button><a href="https://ca.linkedin.com/jobs/view/engineering-co-op-student-structures-at-aecon-group-inc-4469984643" target="_blank" rel="noopener" class="job-card" data-source="LinkedIn" data-scraped="1795633092"><div class="job-card__header"><span class="job-source" style="background:#7A9DB0">LinkedIn</span></div><h3 class="job-title">Engineering Co-op Student - Structures</h3><p class="job-company">Aecon Group Inc.</p><p class="job-location">📍 Calgary, Alberta, Canada</p><p class="job-date">🕐 2026-11-25</p></a></div>
-<div class="job-card-wrap" data-job-id="linkedin_c6e4499979d39d35"><button class="dismiss-btn" onclick="dismissJob('linkedin_c6e4499979d39d35',event)" title="Hide this listing">✕</button><a href="https://ca.linkedin.com/jobs/view/engineering-co-op-student-at-ufa-4494744646" target="_blank" rel="noopener" class="job-card" data-source="LinkedIn" data-scraped="1795633092"><div class="job-card__header"><span class="job-source" style="background:#7A9DB0">LinkedIn</span></div><h3 class="job-title">Engineering Co-op Student</h3><p class="job-company">UFA</p><p class="job-location">📍 Calgary, Alberta, Canada</p><p class="job-date">🕐 2026-11-24</p></a></div>
-<div class="job-card-wrap" data-job-id="jobspy_b22bfe1b969f9e85"><button class="dismiss-btn" onclick="dismissJob('jobspy_b22bfe1b969f9e85',event)" title="Hide this listing">✕</button><a href="https://www.linkedin.com/jobs/view/4494744646" target="_blank" rel="noopener" class="job-card" data-source="Linkedin" data-scraped="1795632881"><div class="job-card__header"><span class="job-source" style="background:#555">Linkedin</span></div><h3 class="job-title">Engineering Co-op Student</h3><p class="job-company">UFA</p><p class="job-location">📍 Calgary, Alberta, Canada</p><p class="job-date">🕐 2026-11-24</p><p class="job-desc">Department: Environment, Health & Safety
-  
-  
-Employment Type: Student
-  
-  
-Requisition ID: 1972
-  
-  
-Date Posted: November 24,…</p></a></div>
 <div class="job-card-wrap" data-job-id="firm_bec01a020a666b59"><button class="dismiss-btn" onclick="dismissJob('firm_bec01a020a666b59',event)" title="Hide this listing">✕</button><a href="https://www.mckinleystudios.com/careers/registered-architect" target="_blank" rel="noopener" class="job-card" data-source="Firm Website" data-scraped="1773606385"><div class="job-card__header"><span class="job-source" style="background:#503228">Firm Website</span></div><h3 class="job-title">registered architect / yyc + yvr</h3><p class="job-company">McKinley Studios</p><p class="job-location">📍 Calgary, AB</p><p class="job-date">🕐 On firm website</p><p class="job-desc">Listed on McKinley Studios careers page…</p></a></div></div>
   </section>
 
