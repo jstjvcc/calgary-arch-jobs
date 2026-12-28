@@ -11,17 +11,6 @@
     "scraped_at": "2026-03-15T20:26:25.265869"
   },
   {
-    "id": "linkedin_556b99d337e037b8",
-    "title": "Architectural Contract Administration Assistant",
-    "company": "TalentSphere Staffing Solutions",
-    "location": "Calgary, Alberta, Canada",
-    "source": "LinkedIn",
-    "url": "https://ca.linkedin.com/jobs/view/architectural-contract-administration-assistant-at-talentsphere-staffing-solutions-4480157412",
-    "date": "2026-11-27",
-    "description": "",
-    "scraped_at": "2026-11-28T17:15:41.873737"
-  },
-  {
     "id": "linkedin_9d850ea905af1ba3",
     "title": "Architect, Workplace and Power Platform",
     "company": "Softchoice",
@@ -911,5 +900,27 @@
     "date": "2026-12-24",
     "description": "**What Vista Does**\n-------------------\n\nVista Projects is an integrated engineering firm who has been solving complex challenges in the energy industry since 1985. We are innovators at our core. We continually find better, smarter ways to design and deliver oil and gas projects, and we are proud to be contributing on some of the most exciting low-carbon and synthetic fuel developments in the North America. For our people, that means meaningful, varied work and a real chance to shape how modern ",
     "scraped_at": "2026-12-25T16:06:11.161035"
+  },
+  {
+    "id": "jobspy_23a42f2f9e07401d",
+    "title": "System Engineering Intern",
+    "company": "Lockheed Martin",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4504769725",
+    "date": "2026-12-28",
+    "description": "**Standard Job Description**\nAs a Systems Engineer you will be working on mission critical software for the control and analytics of uncrewed vehicles and systems.\n  \n  \nLockheed Martin Skunk Works Canada software is deployed globally in Small (SUAS), Medium (Shadow RQ-7), Large (Grey Eagle MQ-1C), and high altitude pseudo satellite (HAPS) systems as well as surface vehicles and target systems.\n  \n  \nAs part of the Skunk Works team, you'll have the opportunity to work on cutting edge next genera",
+    "scraped_at": "2026-12-28T19:37:55.974586"
+  },
+  {
+    "id": "jobspy_7bd72bdf3c033f55",
+    "title": "System Engineering Intern",
+    "company": "Lockheed Martin",
+    "location": "Calgary, Alberta, Canada",
+    "source": "Linkedin",
+    "url": "https://www.linkedin.com/jobs/view/4504772458",
+    "date": "2026-12-28",
+    "description": "nan",
+    "scraped_at": "2026-12-28T19:37:55.974662"
   }
 ]
