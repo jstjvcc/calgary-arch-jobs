@@ -11,50 +11,6 @@
     "scraped_at": "2026-03-15T20:26:25.265869"
   },
   {
-    "id": "jobspy_aec6ad73b8aa6787",
-    "title": "Assistant Professor of Architecture (2 FT positions)",
-    "company": "University of Calgary",
-    "location": "Calgary, AB, Canada",
-    "source": "Indeed",
-    "url": "https://ca.indeed.com/viewjob?jk=9c0ddcd11f7983bb",
-    "date": "2026-12-02",
-    "description": "**Description**\n\n  \n\n**Assistant Professor, Architecture (2 FT POSITIONS)**\n\nThe **School of Architecture, Planning and Landscape (SAPL)** at the University of Calgary invites applications for **two tenure-track positions** in Architecture at the rank of **Assistant Professor** with a primary focus in Design Studio and a secondary focus in at least one of the following areas:\n\n* **Indigenous Design, Knowledge Systems, and Material Practices**\n* **Computational and Generative Design, Digital Tech",
-    "scraped_at": "2026-12-02T06:16:01.959703"
-  },
-  {
-    "id": "jobspy_c456c8acf707fa8e",
-    "title": "Land Development Engineering Student (Co-op) \u2013 16 Months",
-    "company": "EXP",
-    "location": "Calgary, AB, Canada",
-    "source": "Indeed",
-    "url": "https://ca.indeed.com/viewjob?jk=ed643b0d1eed7105",
-    "date": "2026-12-01",
-    "description": "**Land Development Engineering Student (Co-op) \u2013 16 Months**  \n**Calgary, AB**\n\nAt EXP, we\u2019re driven to provide innovative solutions for the world\u2019s built and natural environments. As a team of engineers, architects, designers, scientists, creators and a community of professionals, we bring diverse and talented people together to solve the world\u2019s most complex challenges. Here, you join a team that leverages differences, harnesses their entrepreneurial spirit in an employee-owned company, that b",
-    "scraped_at": "2026-12-02T06:16:01.959992"
-  },
-  {
-    "id": "jobspy_a79a029dd9cccb78",
-    "title": "Architecte/leader technique AWS",
-    "company": "Deloitte",
-    "location": "Calgary, Alberta, Canada",
-    "source": "Linkedin",
-    "url": "https://www.linkedin.com/jobs/view/4496637286",
-    "date": "2026-12-01",
-    "description": "nan",
-    "scraped_at": "2026-12-02T06:16:01.961824"
-  },
-  {
-    "id": "jobspy_1f60835b47dc88dc",
-    "title": "Assistant Professor of Architecture (History and Theory)",
-    "company": "University of Calgary",
-    "location": "Calgary, AB, Canada",
-    "source": "Indeed",
-    "url": "https://ca.indeed.com/viewjob?jk=5de54e8b51740906",
-    "date": "2026-12-02",
-    "description": "**Description**\n\n  \n\n**Assistant Professor, Architecture in History/Theory**\n\nThe **School of Architecture, Planning and Landscape (SAPL)** at the University of Calgary invites applications for a full-time **tenure-track position in Architecture** at the rank of **Assistant Professor**, with a primary focus in **Architectural History and Theory** and the ability to teach at both the undergraduate and graduate levels. The successful candidate will contribute to shaping and evolving the history an",
-    "scraped_at": "2026-12-02T06:17:59.847142"
-  },
-  {
     "id": "jobspy_076826ced9d616ef",
     "title": "January 2027 Mining and Geology Systems Co-op",
     "company": "Glencore",
@@ -911,5 +867,16 @@
     "date": "2026-12-22",
     "description": "nan",
     "scraped_at": "2026-12-31T16:52:29.964883"
+  },
+  {
+    "id": "jobspy_aff8fbc1c3009141",
+    "title": "Electrical Designer/ Engineer",
+    "company": "EPro Consultants Ltd",
+    "location": "Calgary, AB, Canada",
+    "source": "Indeed",
+    "url": "https://ca.indeed.com/viewjob?jk=94d927dc7c9fba64",
+    "date": "2026-12-14",
+    "description": "EPro Team is seeking a qualified Electrical Designer / Engineer with experience across various market sectors such as residential, commercial, retail, institutional, and tenant improvements to join our growing operations.\n\nThe Electrical Designer will prepare technical drawings for internal and external clients. Key activities include consulting with internal and external stakeholders, coordinating drafting deliverables, and developing and implementing procedures for the efficient delivery of te",
+    "scraped_at": "2027-01-01T17:00:21.786537"
   }
 ]
